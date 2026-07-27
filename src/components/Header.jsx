@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
 import "./Header.css";
 import logo from "../assets/image/logo.png";
 
@@ -14,6 +15,8 @@ const LINKS = [
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
+  const isHome = location.pathname === "/";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -24,7 +27,7 @@ export default function Header() {
   return (
     <header className={`header ${scrolled ? "header--scrolled" : ""}`}>
       <div className="container header__inner">
-        <a href="#inicio" className="header__logo">
+        <Link to="/" className="header__logo">
           <img
             src={logo}
             alt="Gabrielle Costa Advocacia"
@@ -34,18 +37,28 @@ export default function Header() {
             Gabrielle Costa
             <small>Advocacia Previdenciária</small>
           </span>
-        </a>
+        </Link>
 
         <nav className={`header__nav ${menuOpen ? "is-open" : ""}`}>
-          {LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={() => setMenuOpen(false)}
-            >
-              {link.label}
-            </a>
-          ))}
+          {LINKS.map((link) =>
+            isHome ? (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => setMenuOpen(false)}
+              >
+                {link.label}
+              </a>
+            ) : (
+              <Link
+                key={link.href}
+                to={`/${link.href}`}
+                onClick={() => setMenuOpen(false)}
+              >
+                {link.label}
+              </Link>
+            ),
+          )}
         </nav>
 
         <a
