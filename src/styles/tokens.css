@@ -1,0 +1,54 @@
+:root {
+  /* cores base — herdadas do site original, com dourado refinado */
+  --navy-900: #071a29;
+  --navy-800: #0a2336;
+  --navy-700: #0f2f47;
+  --gold-600: #b8955f;
+  --gold-500: #c9a769;
+  --gold-300: #e2cda0;
+  --cream-100: #f8f5ee;
+  --cream-200: #f0ebe0;
+  --ink: #1c1a17;
+  --text-on-navy: #f4f1ea;
+  --text-on-navy-muted: #b9c2ce;
+
+  /* tipografia */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+
+  /* espaçamentos e forma */
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-full: 999px;
+  --container: 1200px;
+  --section-y: 88px;
+
+  /* transições */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--cream-100);
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+@media (max-width: 900px) {
+  .container {
+    padding: 0 20px;
+  }
+  :root {
+    --section-y: 56px;
+  }
+}

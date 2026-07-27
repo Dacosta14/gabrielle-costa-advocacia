@@ -1,0 +1,153 @@
+.especialidades {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(209, 209, 209, 0.03), rgba(223, 207, 207, 0)),
+    var(--navy-900);
+  padding: var(--section-y, 88px) 0;
+  text-align: center;
+}
+
+.especialidades__eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--gold-300, #e5c27a);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.especialidades__titulo {
+  max-width: 720px;
+  margin: 0 auto 46px;
+  color: var(--text-on-navy, #ffffff);
+  font-family: var(--font-display, serif);
+  font-size: clamp(28px, 3.5vw, 42px);
+  line-height: 1.15;
+}
+
+.especialidades__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  text-align: left;
+}
+
+.especialidades__card {
+  display: flex;
+  min-height: 230px;
+  flex-direction: column;
+  padding: 30px 26px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-md, 8px);
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.055),
+      rgba(255, 255, 255, 0.02)
+    ),
+    var(--navy-700, #22304a);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
+  opacity: 0;
+  transform: translateY(16px);
+  animation: cardRise 0.6s var(--ease, ease) forwards;
+  animation-delay: var(--delay, 0s);
+  transition:
+    transform 0.25s var(--ease, ease),
+    border-color 0.25s var(--ease, ease),
+    background 0.25s var(--ease, ease),
+    box-shadow 0.25s var(--ease, ease);
+}
+
+.especialidades__card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(229, 194, 122, 0.72);
+  background:
+    linear-gradient(
+      180deg,
+      rgba(229, 194, 122, 0.09),
+      rgba(255, 255, 255, 0.025)
+    ),
+    var(--navy-700, #22304a);
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.22);
+}
+
+.especialidades__card i {
+  display: inline-grid;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 20px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(229, 194, 122, 0.12);
+  color: var(--gold-300, #e5c27a);
+  font-size: 22px;
+}
+
+.especialidades__card h3 {
+  margin: 0 0 10px;
+  color: var(--text-on-navy, #ffffff);
+  font-family: var(--font-display, serif);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.especialidades__card p {
+  margin: 0;
+  color: var(--text-on-navy-muted, rgba(255, 255, 255, 0.72));
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+@keyframes cardRise {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1100px) {
+  .especialidades__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .especialidades__card {
+    min-height: 210px;
+  }
+}
+
+@media (max-width: 640px) {
+  .especialidades {
+    padding: 64px 0;
+  }
+
+  .especialidades__titulo {
+    margin-bottom: 32px;
+    font-size: clamp(26px, 8vw, 34px);
+  }
+
+  .especialidades__grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .especialidades__card {
+    min-height: auto;
+    padding: 26px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .especialidades__card {
+    opacity: 1;
+    transform: none;
+    animation: none;
+    transition: none;
+  }
+
+  .especialidades__card:hover {
+    transform: none;
+  }
+}
