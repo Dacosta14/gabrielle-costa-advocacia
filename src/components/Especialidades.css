@@ -93,10 +93,9 @@
   font-weight: 700;
   line-height: 1.25;
 }
-
 .especialidades__card p {
   margin: 0;
-  color: var(--text-on-navy-muted, rgba(255, 255, 255, 0.72));
+  color: rgba(255, 255, 255, 0.72);
   font-size: 13.5px;
   line-height: 1.65;
 }

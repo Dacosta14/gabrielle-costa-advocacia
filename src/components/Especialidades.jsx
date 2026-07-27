@@ -47,16 +47,15 @@ export default function Especialidades() {
   return (
     <section id="especialidades" className="especialidades">
       <div className="container">
-        <span className="especialidades_eyebrown">Especialidades</span>
-        <h2 className="especialidades_titulo">Como posso te ajudar</h2>
+        <span className="especialidades__eyebrow">Especialidades</span>
+        <h2 className="especialidades__titulo">Como posso te ajudar</h2>
         <div className="especialidades__grid">
           {ITENS.map((item, i) => (
             <div
               key={item.titulo}
               className="especialidades__card"
-              style={{ "--delay": "${0.08 * (i % 4)}s" }}
+              style={{ "--delay": `${0.08 * (i % 4)}s` }}
             >
-              {" "}
               <i className={`bi ${item.icon}`} aria-hidden="true"></i>
               <h3>{item.titulo}</h3>
               <p>{item.texto}</p>

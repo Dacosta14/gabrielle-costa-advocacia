@@ -1,5 +1,4 @@
 :root {
-  /* cores base — herdadas do site original, com dourado refinado */
   --navy-900: #071a29;
   --navy-800: #0a2336;
   --navy-700: #0f2f47;
@@ -12,18 +11,15 @@
   --text-on-navy: #f4f1ea;
   --text-on-navy-muted: #b9c2ce;
 
-  /* tipografia */
-  --font-display: 'Playfair Display', Georgia, serif;
-  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", -apple-system, sans-serif;
 
-  /* espaçamentos e forma */
   --radius-sm: 6px;
   --radius-md: 14px;
   --radius-full: 999px;
   --container: 1200px;
   --section-y: 88px;
 
-  /* transições */
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
