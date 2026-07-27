@@ -26,7 +26,7 @@ export default function Inicio() {
 
           <div className="hero__actions">
             <a
-              href="https://wa.me/11945810254"
+              href="https://wa.me/5511945810254"
               target="_blank"
               rel="noreferrer"
               className="hero__btn hero__btn--primary"

@@ -136,7 +136,7 @@ export default function ArtigoDetalhe() {
             <p>Fale direto comigo e vamos entender o seu caso.</p>
           </div>
           <a
-            href="https://wa.me/11945810254"
+            href="https://wa.me/5511945810254"
             target="_blank"
             rel="noreferrer"
             className="artigo-detalhe__cta-btn"
